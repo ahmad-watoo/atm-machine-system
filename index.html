@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/png" href="atm-logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <title>ATM Machine</title>
+</head>
+<body>
+    <div class="atm-container">
+        <!-- atm login machine -->
+        <div class="atm-user-pin">
+            <h1>Welcome to the ATM</h1>
+            <p>Please insert your card and enter your PIN.</p>
+            <input type="password" id="pin-input" placeholder="Enter PIN">
+            <button id="submit-pin">Submit</button>
+        </div>
+        <!-- atm options -->
+        <div class="atm-options" style="display: none;">
+            <h2>ATM Options</h2>
+            <button id="check-balance">Check Balance</button>
+            <button id="withdraw-cash">Withdraw Cash</button>
+            <button id="deposit-cash">Deposit Cash</button>
+            <button id="exit">Exit</button>
+        </div>
+        <!-- atm balance -->
+        <div class="atm-balance" style="display: none;">
+            <h2>Your Balance</h2>
+            <h3 id="username"></h3>
+            <p id="balance-amount"></p>
+            <button id="back-to-options">Back to Options</button>
+        </div>
+        <!-- atm withdraw -->
+        <div class="atm-withdraw" style="display: none;">
+            <h2>Withdraw Cash</h2>
+            <input type="number" id="withdraw-amount" placeholder="Enter amount to withdraw">
+            <button id="confirm-withdraw">Confirm Withdraw</button>
+            <button id="back-to-options-withdraw">Back to Options</button>
+        </div>
+        <!-- atm deposit -->
+        <div class="atm-deposit" style="display: none;">
+            <h2>Deposit Cash</h2>
+            <input type="number" id="deposit-amount" placeholder="Enter amount to deposit">
+            <button id="confirm-deposit">Confirm Deposit</button>
+            <button id="back-to-options-deposit">Back to Options</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
